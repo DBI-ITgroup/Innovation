@@ -214,7 +214,7 @@ html {
 }
 
 .about-section{
-background: #0f2027; 
+background: linear-gradient(135deg, rgba(100, 143, 161, 0.9), rgba(64, 60, 144, 0.9));
 }
 
 /* Cards Layout */
