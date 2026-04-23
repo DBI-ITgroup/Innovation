@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YTIP Programme</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+       <div class="nav-container">
+            <div class="logo">YTIP</div>
+
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+
+                <a href="#register" class="nav-btn">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero-slider">
+
+        <!-- Slide 1 (you will edit later) -->
+        <div class="slide">
+            <h1>Call For Applications</h1>
+            <p>Inviting Students to Apply!</p>
+            <a href="#register" class="btn">
+                <i class="fas fa-paper-plane"></i> Apply Now
+            </a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide active">
+            <h1>Turn Your Innovative Idea Into Reality</h1>
+            <p>Join the Youth Technology Innovation Programme (YTIP)</p>
+            <a href="#register" class="btn">
+                <i class="fas fa-paper-plane"></i> Apply Now
+            </a>
+        </div>
+
+        
+
+    </div>
+
+    <!-- Innovation Section -->
+    <div class="innovation">
+        <div class="innovation-text">
+            <h1>Innovate. <span style="color:#581c87;">Build.</span> Compete</h1>
+            <p>Showcase your idea on a national stage</p>
+            <a href="#register" class="btn"><i class="fas fa-paper-plane"></i> Get Started</a>
+        </div>
+        <div class="innovation-image">
+            <img src="img/inno3.png" alt="Innovation Image">
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about-section" id="about">
+        <div class="section">
+            <h2>About the Programme</h2>
+            <p class="text">
+                The Youth Technology Innovation Programme (YTIP) empowers young innovators 
+                to transform their ideas into impactful solutions. Through mentorship, 
+                possible funding opportunities, and competitions. Participants gain real-world 
+                experience in innovation and entrepreneurship.
+            </p>
+        </div>
+
+     
+        <!-- Who Can Apply -->
+        <div class="section cards">
+            <h2>Who Can Apply?</h2>
+
+            <!-- Card 1 -->
+            <div class="flip-card card1">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>University Students</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Students currently enrolled in higher education institutions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flip-card card2">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>TVET Students</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Students from Technical and Vocational Education and Training colleges.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flip-card card3">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>Young Innovators</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Innovators from Rhodes University, Ingwe TVET College and Buffalo City College with a creative idea ready to be developed.</p>
+                    </div>
+                </div>
+            </div>
+
+           
+        </div>
+
+         <div class="section cards">
+            <h2>What You Get</h2>
+
+            <!-- Card 1 -->
+            <div class="flip-card card4">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>Funding</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Potential Access to funding opportunities to grow your innovation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flip-card card5">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>Mentorship</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Guidance from industry experts and experienced mentors.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flip-card card6">
+                <div class="flip-card-inner">
+                    
+                    <!-- FRONT -->
+                    <div class="flip-card-front">
+                        <h3>Competition</h3>
+                    </div>
+
+                    <!-- BACK -->
+                    <div class="flip-card-back">
+                        <p>Showcase your idea at provincial and national level.</p>
+                    </div>
+                </div>
+            </div>
+
+           
+        </div>
+
+    </div>
+    
+
+    <!-- Form Section -->
+    <div class="section" id="register">
+        <div class="form-container">
+
+            <!-- LEFT SIDE (TEXT + Countdown) -->
+            <div class="form-left">
+                 <h3>APPLY NOW!</h3>
+
+
+                <div id="countdown" class="countdown">
+
+                    <div class="time-box">
+                        <div class="flip" id="days">0</div>
+                        <small>Days</small>
+                    </div>
+
+                    <div class="time-box">
+                        <div class="flip" id="hours">0</div>
+                        <small>Hours</small>
+                    </div>
+
+                    <div class="time-box">
+                        <div class="flip" id="minutes">0</div>
+                        <small>Minutes</small>
+                    </div>
+
+                    <div class="time-box">
+                        <div class="flip" id="seconds">0</div>
+                        <small>Seconds</small>
+                    </div>
+
+                </div>
+
+                <h1>Step Up.<span style="color:#581c87;"> Stand Out. </span> Win</h1>
+                <p>
+                    This is more than just an application, it is your chance to compete, grow, and be recognized. 
+                    If you believe in your idea, now is the time to show it.
+                </p>
+            </div>
+
+            <!-- RIGHT SIDE (FORM) -->
+            <div class="form-right">
+                <form id="applicationForm" action="register.php" method="POST">
+
+                    <input type="text" name="student" id="student" placeholder="Student Number">
+                    <small class="error" id="studentError"></small>
+
+                    <input type="text" name="name" id="name" placeholder="Full Name">
+                    <small class="error" id="nameError"></small>
+
+                    <input type="email" name="email" id="email" placeholder="Email Address">
+                    <small class="error" id="emailError"></small>
+                    <input type="text" name="phone" id="phone" placeholder="Phone Number">
+                    <small class="error" id="PhoneError"></small>
+
+                    <select name="institution" id="institution">
+                        <option value="">Select your institution</option>
+                        <option value="Ingwe">Ingwe College</option>
+                        <option value="Buffalo City">Buffalo City College</option>
+                        <option value="Rhodes">Rhodes University</option>
+                    </select>
+                    <small class="error" id="institutionError"></small>
+
+                    <input type="text" name="idea_title" id="idea_title" placeholder="Idea Title">
+                    <small class="error" id="titleError"></small>
+
+                    <textarea name="idea_description" id="idea_description" placeholder="Describe your idea"></textarea>
+                    <small class="error" id="descError"></small>
+
+                    <button type="submit">Submit Application</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+      <!-- FAQ -->
+    <div class="section" id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">Who can apply?</div>
+                <div class="faq-answer">
+                    <p>University and TVET students, as well as young innovators with tech ideas.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I apply?</div>
+                <div class="faq-answer">
+                    <p>Complete the application form above and submit your idea.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Is it free?</div>
+                <div class="faq-answer">
+                    <p>Yes, participation in the programme is completely free.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What type of ideas are accepted?</div>
+                <div class="faq-answer">
+                    <p>Ideas in areas such as:Agri-Tech, HealthTech, Energy & Green Economy, Social Innovation,Ocean Economy
+                        Sustainability, etc</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Does my idea need to be fully developed?</div>
+                <div class="faq-answer">
+                    <p>No, early-stage ideas are welcome, but they must be clear and feasible.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I submit more than one idea?</div>
+                <div class="faq-answer">
+                    <p>One idea per applicant/team</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What are the stages of the competition?</div>
+                <div class="faq-answer">
+                    <p>1. Application phase 2. Preliminary round 3. Mentorship & training 4. Semi-finals 5. Finals</p>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+    <!-- JS -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+
+         const slides = document.querySelectorAll(".slide");
+            let index = 0;
+
+            function showSlide() {
+                slides.forEach(slide => slide.classList.remove("active"));
+                index = (index + 1) % slides.length;
+                slides[index].classList.add("active");
+            }
+
+            setInterval(showSlide, 4000); // change every 4 seconds
+           
+            // COUNTDOWN FLIP FUNCTION
+           
+            function updateFlip(id, value) {
+                const el = document.getElementById(id);
+
+                if (el && el.innerText != value) {
+                    el.classList.remove("animate");
+                    void el.offsetWidth;
+                    el.innerText = value;
+                    el.classList.add("animate");
+                }
+            }
+
+            
+            // COUNTDOWN TIMER
+            
+            const countDownDate = new Date("July 20, 2026 23:59:59").getTime();
+
+            setInterval(() => {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+
+                if (distance < 0) {
+                    document.getElementById("countdown").innerHTML = '<span style="color:#ff4d4d; font-weight:700; font-size:1.5rem;">The competition is now closed!</span>';
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                updateFlip("days", days);
+                updateFlip("hours", hours);
+                updateFlip("minutes", minutes);
+                updateFlip("seconds", seconds);
+
+            }, 1000);
+
+
+            
+            // FAQ TOGGLE
+            
+            document.querySelectorAll(".faq-question").forEach(question => {
+                question.addEventListener("click", () => {
+                    const answer = question.nextElementSibling;
+
+                    document.querySelectorAll(".faq-answer").forEach(a => {
+                        if (a !== answer) {
+                            a.style.maxHeight = null;
+                            a.previousElementSibling.classList.remove("active");
+                        }
+                    });
+
+                    if (answer.style.maxHeight) {
+                        answer.style.maxHeight = null;
+                        question.classList.remove("active");
+                    } else {
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                        question.classList.add("active");
+                    }
+                });
+            });
+
+
+            
+            // FORM VALIDATION
+           
+            const form = document.getElementById("applicationForm");
+
+            form.addEventListener("submit", function (e) {
+
+                let valid = true;
+                const student = document.getElementById("student");
+                const phone = document.getElementById("phone");
+
+                const name = document.getElementById("name");
+                const email = document.getElementById("email");
+                const institution = document.getElementById("institution");
+                const title = document.getElementById("idea_title");
+                const desc = document.getElementById("idea_description");
+
+                // CLEAR ERRORS
+                document.querySelectorAll(".error").forEach(el => el.innerText = "");
+                document.querySelectorAll("input, textarea").forEach(el => el.classList.remove("error-border"));
+
+                // NAME (letters + spaces only)
+                const namePattern = /^[A-Za-z\s]+$/;
+                if (name.value.trim() === "") {
+                    showError(name, "nameError", "Full name is required");
+                    valid = false;
+                } else if (!namePattern.test(name.value.trim())) {
+                    showError(name, "nameError", "Letters and spaces only");
+                    valid = false;
+                }
+                
+                // Student number validation (Numners only)
+                const studentPattern = /^[0-9]+$/;
+
+                if (student.value.trim() === "") {
+                    showError(student, "studentError", "Student number is required");
+                    valid = false;
+                } else if (!studentPattern.test(student.value.trim())) {
+                    showError(student, "studentError", "Numbers only");
+                    valid = false;
+                }
+
+                //Phone number validation (number only)
+                const phonePattern = /^[0-9]+$/;
+
+                if (phone.value.trim() === "") {
+                    showError(phone, "phoneError", "Phone number is required");
+                    valid = false;
+                } else if (!phonePattern.test(phone.value.trim())) {
+                    showError(phone, "phoneError", "Numbers only");
+                    valid = false;
+                }
+               
+                // EMAIL
+                if (!validateEmail(email.value)) {
+                    showError(email, "emailError", "Enter a valid email");
+                    valid = false;
+                }
+
+                // INSTITUTION
+                if (institution.value.trim() === "") {
+                    showError(institution, "institutionError", "Required");
+                    valid = false;
+                }
+
+                // TITLE
+                if (title.value.trim() === "") {
+                    showError(title, "titleError", "Required");
+                    valid = false;
+                }
+
+                // DESCRIPTION
+                if (desc.value.trim().length < 10) {
+                    showError(desc, "descError", "Min 10 characters");
+                    valid = false;
+                }
+
+                // STOP SUBMIT IF INVALID
+                if (!valid) {
+                    e.preventDefault();
+                }
+            });
+
+
+           
+            // ERROR DISPLAY FUNCTION
+            
+            function showError(input, errorId, message) {
+                document.getElementById(errorId).innerText = message;
+                input.classList.add("error-border");
+            }
+
+           
+            // EMAIL VALIDATION
+         
+            function validateEmail(email) {
+                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            }
+
+            
+            
+            // SUCCESS POPUP
+          
+            const popup = document.getElementById("successPopup");
+            const closeBtn = document.getElementById("closePopup");
+
+            const params = new URLSearchParams(window.location.search);
+
+            // SHOW POPUP
+            if (params.get("success") === "1") {
+                popup.style.display = "flex";
+            }
+
+            // CLOSE POPUP
+            closeBtn.addEventListener("click", function () {
+                popup.style.display = "none";
+
+                // remove ?success=1 from URL (no reload)
+                window.history.replaceState({}, document.title, window.location.pathname);
+            });
+
+            const errorPopup = document.getElementById("errorPopup");
+            const closeErrorBtn = document.getElementById("closeErrorPopup");
+            const errorMessage = document.getElementById("errorMessage");
+
+            // SHOW ERROR POPUP
+            if (params.get("error") === "student") {
+                errorMessage.innerText = "Student number already exists!";
+                errorPopup.style.display = "flex";
+            }
+
+            if (params.get("error") === "email") {
+                errorMessage.innerText = "Email already exists!";
+                errorPopup.style.display = "flex";
+            }
+
+            // CLOSE ERROR POPUP
+            closeErrorBtn.addEventListener("click", function () {
+                errorPopup.style.display = "none";
+
+                // remove ?error=... from URL
+                window.history.replaceState({}, document.title, window.location.pathname);
+            });
+
+        });
+    </script>
+
+    <div id="successPopup" class="popup">
+        <div class="popup-content">
+            <h2> Congratulations!</h2>
+            <p>You have successfully registered.</p>
+            <button id="closePopup">OK</button>
+        </div>
+    </div>
+    <div id="errorPopup" class="popup">
+    <div class="popup-content">
+        <h2>⚠️ Error</h2>
+        <p id="errorMessage">Something went wrong</p>
+        <button id="closeErrorPopup">OK</button>
+    </div>
+</div>
+</body>
+</html>
